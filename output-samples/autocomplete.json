@@ -1,0 +1,241 @@
+{
+  "suggestions": [
+    {
+      "id": "8042",
+      "label": "Milano",
+      "type": "comune",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [],
+      "url": "Milano"
+    },
+    {
+      "id": "50112",
+      "label": "Milano 3",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "7949",
+      "macrozone_ids": [
+        "50112"
+      ],
+      "url": "milano-3"
+    },
+    {
+      "id": "20525",
+      "label": "Via Milano",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "CO",
+      "city_id": "7525",
+      "macrozone_ids": [
+        "20525"
+      ],
+      "url": "via-milano"
+    },
+    {
+      "id": "50928",
+      "label": "Porta Milano",
+      "type": "zone",
+      "region_id": "pie",
+      "province_id": "AL",
+      "city_id": "9022",
+      "macrozone_ids": [
+        "50928"
+      ],
+      "url": "porta-milano"
+    },
+    {
+      "id": "19053",
+      "label": "Milano Fiori",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "7945",
+      "macrozone_ids": [
+        "19053"
+      ],
+      "url": "milano-fiori"
+    },
+    {
+      "id": "11141",
+      "label": "Milano Due",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8088",
+      "macrozone_ids": [
+        "11141"
+      ],
+      "url": "milano-due"
+    },
+    {
+      "id": "10951",
+      "label": "Milano Marittima",
+      "type": "zone",
+      "region_id": "emi",
+      "province_id": "RA",
+      "city_id": "6149",
+      "macrozone_ids": [
+        "10951"
+      ],
+      "url": "milano-marittima"
+    },
+    {
+      "id": "MI",
+      "label": "Milano",
+      "type": "province",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": null,
+      "macrozone_ids": [],
+      "url": "Milano"
+    },
+    {
+      "id": "184",
+      "label": "Aurora, Barriera di Milano, Rebaudengo",
+      "type": "zone",
+      "region_id": "pie",
+      "province_id": "TO",
+      "city_id": "9987",
+      "macrozone_ids": [
+        "184"
+      ],
+      "url": "aurora-barriera-milano-rebaudengo"
+    },
+    {
+      "id": "10213",
+      "label": "Borgo Milano, Stadio, San Massimo, Croce Bianca",
+      "type": "zone",
+      "region_id": "ven",
+      "province_id": "VR",
+      "city_id": "12583",
+      "macrozone_ids": [
+        "10213"
+      ],
+      "url": "borgo-milano-stadio-san-massimo"
+    },
+    {
+      "id": "10046",
+      "label": "Centro",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10046"
+      ],
+      "url": "centro"
+    },
+    {
+      "id": "10057",
+      "label": "Navigli",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10057"
+      ],
+      "url": "zona-navigli"
+    },
+    {
+      "id": "10294",
+      "label": "Forlanini",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10294"
+      ],
+      "url": "forlanini"
+    },
+    {
+      "id": "10072",
+      "label": "Affori, Bovisa",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10072"
+      ],
+      "url": "affori-bovisa"
+    },
+    {
+      "id": "10316",
+      "label": "Precotto, Turro",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10316"
+      ],
+      "url": "precotto-turro"
+    },
+    {
+      "id": "10317",
+      "label": "Udine, Lambrate",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10317"
+      ],
+      "url": "udine-lambrate"
+    },
+    {
+      "id": "10321",
+      "label": "Napoli, Soderini",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10321"
+      ],
+      "url": "napoli-soderini"
+    },
+    {
+      "id": "10049",
+      "label": "Genova, Ticinese",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10049"
+      ],
+      "url": "genova-ticinese"
+    },
+    {
+      "id": "10065",
+      "label": "San Siro, Trenno",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10065"
+      ],
+      "url": "san-siro-trenno"
+    },
+    {
+      "id": "10067",
+      "label": "Famagosta, Barona",
+      "type": "zone",
+      "region_id": "lom",
+      "province_id": "MI",
+      "city_id": "8042",
+      "macrozone_ids": [
+        "10067"
+      ],
+      "url": "famagosta-barona"
+    }
+  ],
+  "market": "it"
+}

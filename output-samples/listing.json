@@ -1,0 +1,626 @@
+{
+  "id": 134047753,
+  "uuid": "c8c95f8e-c228-5c32-a125-66e6e53e6c90",
+  "url": null,
+  "title": "Quadrilocale via delle Asole 2, Duomo, Milano",
+  "contract": "sale",
+  "is_new": false,
+  "luxury": true,
+  "is_project": false,
+  "is_mosaic": null,
+  "visibility": "supervetrina",
+  "typology": "Appartamento",
+  "category": "Residenziale",
+  "price": {
+    "value": 2400000,
+    "formatted": "€ 2.400.000",
+    "min_value": null,
+    "max_value": null,
+    "currency": "EUR",
+    "visible": true,
+    "price_per_sqm": "15.000 €/m²",
+    "loan_from": null
+  },
+  "location": {
+    "address": "Via delle Asole",
+    "latitude": 45.463,
+    "longitude": 9.1863,
+    "marker": "marker",
+    "region": "Lombardia",
+    "province": "Milano",
+    "city": "Milano",
+    "macrozone": "Centro",
+    "microzone": "Duomo",
+    "zipcode": null,
+    "nation_code": "IT",
+    "nation_name": "Italia"
+  },
+  "surface": "160 m²",
+  "rooms": "4",
+  "bathrooms": "2",
+  "floor": "3",
+  "energy_class": "D",
+  "description": "Nel cuore del centro storico di Milano, a pochi passi dal Duomo, proponiamo in vendita un prestigioso appartamento di 160 mq, situato al terzo piano di un elegante stabile signorile dotato di doppio ascensore e servizio di portineria mezza giornata.\n\nLa proprietà si distingue per l’eleganza degli ambienti, le generose dimensioni e la straordinaria qualità delle finiture. Materiali di altissimo livello, dettagli ricercati e soluzioni architettoniche raffinate caratterizzano ogni ambiente, conferendo alla residenza uno stile esclusivo.\n\nL’appartamento, in eccellenti condizioni interne, gode di un piacevole doppio affaccio e presenta una distribuzione degli spazi armoniosa e funzionale.\n\nLa zona giorno offre ambienti ampi e accoglienti, grazie al doppio soggiorno, affiancati da una spaziosa cucina abitabile.\n\nLa zona notte comprende due camere da letto e due bagni, di cui uno en suite, oltre a una comoda cabina armadio. La generosità degli spazi consente inoltre di valutare una diversa distribuzione interna, con la possibilità di ricavare una terza camera da letto.\n\nLa residenza dispone di riscaldamento centralizzato e impianto di climatizzazione canalizzato, garantendo un elevato comfort abitativo.\n\nLa posizione è di assoluto prestigio: Via delle Asole si trova in uno degli angoli più esclusivi del centro storico milanese, a breve distanza dal Duomo, da Piazza Cordusio e dalle principali vie dello shopping.\n\nUna proprietà di grande rappresentanza, ideale per chi ricerca una residenza esclusiva nel cuore di Milano, dove qualità dei materiali, eleganza e posizione si incontrano.",
+  "photo_count": 36,
+  "has_virtual_tour": true,
+  "photos": [
+    {
+      "id": 2040502871,
+      "caption": "Salone",
+      "small": "https://pwm.im-cdn.it/image/2040502871/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502871/cover-m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502871/xxl.jpg"
+    },
+    {
+      "id": 2040502847,
+      "caption": "Salone",
+      "small": "https://pwm.im-cdn.it/image/2040502847/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502847/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502847/xxl.jpg"
+    },
+    {
+      "id": 2040502833,
+      "caption": "Salone",
+      "small": "https://pwm.im-cdn.it/image/2040502833/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502833/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502833/xxl.jpg"
+    },
+    {
+      "id": 2040502969,
+      "caption": "Salone",
+      "small": "https://pwm.im-cdn.it/image/2040502969/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502969/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502969/xxl.jpg"
+    },
+    {
+      "id": 2040502895,
+      "caption": "Ufficio",
+      "small": "https://pwm.im-cdn.it/image/2040502895/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502895/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502895/xxl.jpg"
+    },
+    {
+      "id": 2040502983,
+      "caption": "Interno non residenziale",
+      "small": "https://pwm.im-cdn.it/image/2040502983/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502983/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502983/xxl.jpg"
+    },
+    {
+      "id": 2040502991,
+      "caption": "Corridoio",
+      "small": "https://pwm.im-cdn.it/image/2040502991/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502991/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502991/xxl.jpg"
+    },
+    {
+      "id": 2040502917,
+      "caption": "Interno non residenziale",
+      "small": "https://pwm.im-cdn.it/image/2040502917/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502917/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502917/xxl.jpg"
+    },
+    {
+      "id": 2040503001,
+      "caption": "Salone",
+      "small": "https://pwm.im-cdn.it/image/2040503001/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040503001/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040503001/xxl.jpg"
+    },
+    {
+      "id": 2040503011,
+      "caption": "Salone",
+      "small": "https://pwm.im-cdn.it/image/2040503011/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040503011/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040503011/xxl.jpg"
+    },
+    {
+      "id": 2040503027,
+      "caption": "Ufficio",
+      "small": "https://pwm.im-cdn.it/image/2040503027/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040503027/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040503027/xxl.jpg"
+    },
+    {
+      "id": 2040503043,
+      "caption": "Salone",
+      "small": "https://pwm.im-cdn.it/image/2040503043/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040503043/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040503043/xxl.jpg"
+    },
+    {
+      "id": 2040502825,
+      "caption": "Corridoio",
+      "small": "https://pwm.im-cdn.it/image/2040502825/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502825/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502825/xxl.jpg"
+    },
+    {
+      "id": 2040502523,
+      "caption": "Cucina",
+      "small": "https://pwm.im-cdn.it/image/2040502523/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502523/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502523/xxl.jpg"
+    },
+    {
+      "id": 2040502549,
+      "caption": "Cucina",
+      "small": "https://pwm.im-cdn.it/image/2040502549/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502549/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502549/xxl.jpg"
+    },
+    {
+      "id": 2040502571,
+      "caption": "Cucina",
+      "small": "https://pwm.im-cdn.it/image/2040502571/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502571/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502571/xxl.jpg"
+    },
+    {
+      "id": 2040502599,
+      "caption": "Cucina",
+      "small": "https://pwm.im-cdn.it/image/2040502599/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502599/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502599/xxl.jpg"
+    },
+    {
+      "id": 2040502613,
+      "caption": "Cucina",
+      "small": "https://pwm.im-cdn.it/image/2040502613/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502613/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502613/xxl.jpg"
+    },
+    {
+      "id": 2040502695,
+      "caption": "Camera da letto",
+      "small": "https://pwm.im-cdn.it/image/2040502695/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502695/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502695/xxl.jpg"
+    },
+    {
+      "id": 2040502767,
+      "caption": "Camera da letto",
+      "small": "https://pwm.im-cdn.it/image/2040502767/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502767/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502767/xxl.jpg"
+    },
+    {
+      "id": 2040502723,
+      "caption": "Camera da letto",
+      "small": "https://pwm.im-cdn.it/image/2040502723/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502723/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502723/xxl.jpg"
+    },
+    {
+      "id": 2040502747,
+      "caption": "Camera da letto",
+      "small": "https://pwm.im-cdn.it/image/2040502747/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502747/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502747/xxl.jpg"
+    },
+    {
+      "id": 2040502623,
+      "caption": "Corridoio",
+      "small": "https://pwm.im-cdn.it/image/2040502623/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502623/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502623/xxl.jpg"
+    },
+    {
+      "id": 2040502631,
+      "caption": "Bagno",
+      "small": "https://pwm.im-cdn.it/image/2040502631/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502631/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502631/xxl.jpg"
+    },
+    {
+      "id": 2040502641,
+      "caption": "Ripostiglio",
+      "small": "https://pwm.im-cdn.it/image/2040502641/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502641/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502641/xxl.jpg"
+    },
+    {
+      "id": 2040502669,
+      "caption": "Bagno",
+      "small": "https://pwm.im-cdn.it/image/2040502669/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502669/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502669/xxl.jpg"
+    },
+    {
+      "id": 2040502653,
+      "caption": "Bagno",
+      "small": "https://pwm.im-cdn.it/image/2040502653/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502653/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502653/xxl.jpg"
+    },
+    {
+      "id": 2040502475,
+      "caption": "Camera da letto",
+      "small": "https://pwm.im-cdn.it/image/2040502475/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502475/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502475/xxl.jpg"
+    },
+    {
+      "id": 2040502461,
+      "caption": "Camera da letto",
+      "small": "https://pwm.im-cdn.it/image/2040502461/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502461/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502461/xxl.jpg"
+    },
+    {
+      "id": 2040502485,
+      "caption": "Bagno",
+      "small": "https://pwm.im-cdn.it/image/2040502485/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502485/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502485/xxl.jpg"
+    },
+    {
+      "id": 2040502505,
+      "caption": "Bagno",
+      "small": "https://pwm.im-cdn.it/image/2040502505/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502505/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502505/xxl.jpg"
+    },
+    {
+      "id": 2040502797,
+      "caption": "Balcone",
+      "small": "https://pwm.im-cdn.it/image/2040502797/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502797/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502797/xxl.jpg"
+    },
+    {
+      "id": 2040502817,
+      "caption": "Vista",
+      "small": "https://pwm.im-cdn.it/image/2040502817/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040502817/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040502817/xxl.jpg"
+    },
+    {
+      "id": 2040503093,
+      "caption": "Interno palazzo",
+      "small": "https://pwm.im-cdn.it/image/2040503093/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040503093/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040503093/xxl.jpg"
+    },
+    {
+      "id": 2040503075,
+      "caption": "Facciata",
+      "small": "https://pwm.im-cdn.it/image/2040503075/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040503075/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040503075/xxl.jpg"
+    },
+    {
+      "id": 2040503059,
+      "caption": "Vista",
+      "small": "https://pwm.im-cdn.it/image/2040503059/xxs-c.jpg",
+      "medium": "https://pwm.im-cdn.it/image/2040503059/m-c.jpg",
+      "large": "https://pwm.im-cdn.it/image/2040503059/xxl.jpg"
+    }
+  ],
+  "agency": {
+    "id": 220132,
+    "type": "agency",
+    "display_name": "Frimm Academy Milano",
+    "label": "agenzia",
+    "url": "https://www.immobiliare.it/agenzie-immobiliari/220132/frimm-academy-milano/",
+    "is_paid": true,
+    "guaranteed": false,
+    "show_logo": true,
+    "image_small": "https://pic.im-cdn.it/imagenoresize/1995683528.jpg",
+    "image_large": "https://pic.im-cdn.it/imagenoresize/1995683532.jpg",
+    "phones": [
+      "02 8974 1961"
+    ]
+  },
+  "agent": {
+    "type": "agent",
+    "display_name": "Frimm Academy",
+    "label": "agente immobiliare",
+    "image_gender": "male",
+    "image_url": null,
+    "phones": [
+      "02 8974 1961"
+    ]
+  },
+  "properties_count": null,
+  "properties": [
+    {
+      "is_main": false,
+      "surface": "160 m²",
+      "surface_value": null,
+      "rooms": "4",
+      "bathrooms": "2",
+      "bedrooms": "2",
+      "floor": "3",
+      "elevator": true,
+      "garage": null,
+      "heating": "Centralizzato",
+      "energy_class": "D",
+      "condominium_fees": "€ 900/mese",
+      "typology": "Appartamento",
+      "category": "Residenziale",
+      "caption": "Luminoso Quadrilocale In Via Delle Asole, 2",
+      "description": "Nel cuore del centro storico di Milano, a pochi passi dal Duomo, proponiamo in vendita un prestigioso appartamento di 160 mq, situato al terzo piano di un elegante stabile signorile dotato di doppio ascensore e servizio di portineria mezza giornata.\n\nLa proprietà si distingue per l’eleganza degli ambienti, le generose dimensioni e la straordinaria qualità delle finiture. Materiali di altissimo livello, dettagli ricercati e soluzioni architettoniche raffinate caratterizzano ogni ambiente, conferendo alla residenza uno stile esclusivo.\n\nL’appartamento, in eccellenti condizioni interne, gode di un piacevole doppio affaccio e presenta una distribuzione degli spazi armoniosa e funzionale.\n\nLa zona giorno offre ambienti ampi e accoglienti, grazie al doppio soggiorno, affiancati da una spaziosa cucina abitabile.\n\nLa zona notte comprende due camere da letto e due bagni, di cui uno en suite, oltre a una comoda cabina armadio. La generosità degli spazi consente inoltre di valutare una diversa distribuzione interna, con la possibilità di ricavare una terza camera da letto.\n\nLa residenza dispone di riscaldamento centralizzato e impianto di climatizzazione canalizzato, garantendo un elevato comfort abitativo.\n\nLa posizione è di assoluto prestigio: Via delle Asole si trova in uno degli angoli più esclusivi del centro storico milanese, a breve distanza dal Duomo, da Piazza Cordusio e dalle principali vie dello shopping.\n\nUna proprietà di grande rappresentanza, ideale per chi ricerca una residenza esclusiva nel cuore di Milano, dove qualità dei materiali, eleganza e posizione si incontrano.",
+      "price": {
+        "value": 2400000,
+        "formatted": "€ 2.400.000",
+        "min_value": null,
+        "max_value": null,
+        "currency": "EUR",
+        "visible": true,
+        "price_per_sqm": "15.000 €/m²",
+        "loan_from": null
+      },
+      "features": [],
+      "ga4_features": [
+        "cancello elettrico",
+        "fibra ottica",
+        "videocitofono",
+        "impianto di allarme",
+        "porta blindata",
+        "portiere mezza giornata",
+        "impianto tv centralizzato",
+        "infissi esterni in doppio vetro / pvc",
+        "esposizione doppia"
+      ],
+      "views": [],
+      "photos": [
+        {
+          "id": 2040502871,
+          "caption": "Salone",
+          "small": "https://pwm.im-cdn.it/image/2040502871/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502871/cover-m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502871/xxl.jpg"
+        },
+        {
+          "id": 2040502847,
+          "caption": "Salone",
+          "small": "https://pwm.im-cdn.it/image/2040502847/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502847/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502847/xxl.jpg"
+        },
+        {
+          "id": 2040502833,
+          "caption": "Salone",
+          "small": "https://pwm.im-cdn.it/image/2040502833/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502833/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502833/xxl.jpg"
+        },
+        {
+          "id": 2040502969,
+          "caption": "Salone",
+          "small": "https://pwm.im-cdn.it/image/2040502969/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502969/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502969/xxl.jpg"
+        },
+        {
+          "id": 2040502895,
+          "caption": "Ufficio",
+          "small": "https://pwm.im-cdn.it/image/2040502895/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502895/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502895/xxl.jpg"
+        },
+        {
+          "id": 2040502983,
+          "caption": "Interno non residenziale",
+          "small": "https://pwm.im-cdn.it/image/2040502983/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502983/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502983/xxl.jpg"
+        },
+        {
+          "id": 2040502991,
+          "caption": "Corridoio",
+          "small": "https://pwm.im-cdn.it/image/2040502991/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502991/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502991/xxl.jpg"
+        },
+        {
+          "id": 2040502917,
+          "caption": "Interno non residenziale",
+          "small": "https://pwm.im-cdn.it/image/2040502917/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502917/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502917/xxl.jpg"
+        },
+        {
+          "id": 2040503001,
+          "caption": "Salone",
+          "small": "https://pwm.im-cdn.it/image/2040503001/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040503001/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040503001/xxl.jpg"
+        },
+        {
+          "id": 2040503011,
+          "caption": "Salone",
+          "small": "https://pwm.im-cdn.it/image/2040503011/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040503011/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040503011/xxl.jpg"
+        },
+        {
+          "id": 2040503027,
+          "caption": "Ufficio",
+          "small": "https://pwm.im-cdn.it/image/2040503027/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040503027/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040503027/xxl.jpg"
+        },
+        {
+          "id": 2040503043,
+          "caption": "Salone",
+          "small": "https://pwm.im-cdn.it/image/2040503043/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040503043/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040503043/xxl.jpg"
+        },
+        {
+          "id": 2040502825,
+          "caption": "Corridoio",
+          "small": "https://pwm.im-cdn.it/image/2040502825/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502825/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502825/xxl.jpg"
+        },
+        {
+          "id": 2040502523,
+          "caption": "Cucina",
+          "small": "https://pwm.im-cdn.it/image/2040502523/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502523/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502523/xxl.jpg"
+        },
+        {
+          "id": 2040502549,
+          "caption": "Cucina",
+          "small": "https://pwm.im-cdn.it/image/2040502549/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502549/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502549/xxl.jpg"
+        },
+        {
+          "id": 2040502571,
+          "caption": "Cucina",
+          "small": "https://pwm.im-cdn.it/image/2040502571/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502571/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502571/xxl.jpg"
+        },
+        {
+          "id": 2040502599,
+          "caption": "Cucina",
+          "small": "https://pwm.im-cdn.it/image/2040502599/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502599/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502599/xxl.jpg"
+        },
+        {
+          "id": 2040502613,
+          "caption": "Cucina",
+          "small": "https://pwm.im-cdn.it/image/2040502613/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502613/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502613/xxl.jpg"
+        },
+        {
+          "id": 2040502695,
+          "caption": "Camera da letto",
+          "small": "https://pwm.im-cdn.it/image/2040502695/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502695/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502695/xxl.jpg"
+        },
+        {
+          "id": 2040502767,
+          "caption": "Camera da letto",
+          "small": "https://pwm.im-cdn.it/image/2040502767/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502767/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502767/xxl.jpg"
+        },
+        {
+          "id": 2040502723,
+          "caption": "Camera da letto",
+          "small": "https://pwm.im-cdn.it/image/2040502723/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502723/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502723/xxl.jpg"
+        },
+        {
+          "id": 2040502747,
+          "caption": "Camera da letto",
+          "small": "https://pwm.im-cdn.it/image/2040502747/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502747/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502747/xxl.jpg"
+        },
+        {
+          "id": 2040502623,
+          "caption": "Corridoio",
+          "small": "https://pwm.im-cdn.it/image/2040502623/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502623/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502623/xxl.jpg"
+        },
+        {
+          "id": 2040502631,
+          "caption": "Bagno",
+          "small": "https://pwm.im-cdn.it/image/2040502631/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502631/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502631/xxl.jpg"
+        },
+        {
+          "id": 2040502641,
+          "caption": "Ripostiglio",
+          "small": "https://pwm.im-cdn.it/image/2040502641/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502641/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502641/xxl.jpg"
+        },
+        {
+          "id": 2040502669,
+          "caption": "Bagno",
+          "small": "https://pwm.im-cdn.it/image/2040502669/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502669/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502669/xxl.jpg"
+        },
+        {
+          "id": 2040502653,
+          "caption": "Bagno",
+          "small": "https://pwm.im-cdn.it/image/2040502653/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502653/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502653/xxl.jpg"
+        },
+        {
+          "id": 2040502475,
+          "caption": "Camera da letto",
+          "small": "https://pwm.im-cdn.it/image/2040502475/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502475/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502475/xxl.jpg"
+        },
+        {
+          "id": 2040502461,
+          "caption": "Camera da letto",
+          "small": "https://pwm.im-cdn.it/image/2040502461/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502461/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502461/xxl.jpg"
+        },
+        {
+          "id": 2040502485,
+          "caption": "Bagno",
+          "small": "https://pwm.im-cdn.it/image/2040502485/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502485/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502485/xxl.jpg"
+        },
+        {
+          "id": 2040502505,
+          "caption": "Bagno",
+          "small": "https://pwm.im-cdn.it/image/2040502505/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502505/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502505/xxl.jpg"
+        },
+        {
+          "id": 2040502797,
+          "caption": "Balcone",
+          "small": "https://pwm.im-cdn.it/image/2040502797/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502797/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502797/xxl.jpg"
+        },
+        {
+          "id": 2040502817,
+          "caption": "Vista",
+          "small": "https://pwm.im-cdn.it/image/2040502817/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040502817/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040502817/xxl.jpg"
+        },
+        {
+          "id": 2040503093,
+          "caption": "Interno palazzo",
+          "small": "https://pwm.im-cdn.it/image/2040503093/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040503093/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040503093/xxl.jpg"
+        },
+        {
+          "id": 2040503075,
+          "caption": "Facciata",
+          "small": "https://pwm.im-cdn.it/image/2040503075/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040503075/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040503075/xxl.jpg"
+        },
+        {
+          "id": 2040503059,
+          "caption": "Vista",
+          "small": "https://pwm.im-cdn.it/image/2040503059/xxs-c.jpg",
+          "medium": "https://pwm.im-cdn.it/image/2040503059/m-c.jpg",
+          "large": "https://pwm.im-cdn.it/image/2040503059/xxl.jpg"
+        }
+      ]
+    }
+  ],
+  "creation_date": null,
+  "last_modified_utc": null,
+  "last_modified_at": null
+}

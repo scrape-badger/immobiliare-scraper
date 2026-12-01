@@ -1,0 +1,24 @@
+{
+  "contracts": [
+    "rent",
+    "sale"
+  ],
+  "categories": [
+    "buildings",
+    "commercial",
+    "garages",
+    "land",
+    "offices",
+    "residential",
+    "warehouses"
+  ],
+  "sorts": [
+    "newest",
+    "oldest",
+    "price_asc",
+    "price_desc",
+    "relevance",
+    "surface_asc",
+    "surface_desc"
+  ]
+}

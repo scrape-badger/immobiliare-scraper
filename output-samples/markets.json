@@ -1,0 +1,34 @@
+[
+  {
+    "code": "it",
+    "domain": "www.immobiliare.it",
+    "country_code": "IT",
+    "locale": "it",
+    "currency": "EUR",
+    "name": "Italy"
+  },
+  {
+    "code": "es",
+    "domain": "www.indomio.es",
+    "country_code": "ES",
+    "locale": "es",
+    "currency": "EUR",
+    "name": "Spain (Indomio)"
+  },
+  {
+    "code": "gr",
+    "domain": "www.indomio.gr",
+    "country_code": "GR",
+    "locale": "el",
+    "currency": "EUR",
+    "name": "Greece (Indomio)"
+  },
+  {
+    "code": "lu",
+    "domain": "www.immotop.lu",
+    "country_code": "LU",
+    "locale": "fr",
+    "currency": "EUR",
+    "name": "Luxembourg (Immotop)"
+  }
+]

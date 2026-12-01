@@ -1,0 +1,43 @@
+{
+  "id": 200835,
+  "type": "agency",
+  "name": "Engel & Völkers Roma",
+  "url": "https://www.immobiliare.it/agenzie-immobiliari/200835/engel-voelkers-roma/",
+  "address": "Corso Vittorio Emanuele II 284 00186 - Roma",
+  "description": "Benvenuti da Engel & Völkers, la Sua agenzia immobiliare a Roma.\r\n\r\nEngel & Völkers è l'agenzia immobiliare leader della ristretta cerchia degli operatori specializzati in immobili di pregio. Con 40 anni di esperienza e più di 11.000 dipendenti e collaboratori nel mondo, è uno dei gruppi immobiliari di maggior successo a livello internazionale.\r\n\r\nEngel & Völkers Roma offre un ampio portafoglio di immobili residenziali e commerciali situati nella Capitale, una vasta gamma di servizi professionali dedicati a clienti privati e istituzionali e i vantaggi di una rete internazionale presente in oltre 30 Paesi e 4 continenti a disposizione di acquirenti e venditori.\r\n\r\nAll’interno dell’agenzia immobiliare Engel & Völkers Roma, uno staff di circa 40 dipendenti e una squadra di oltre 200 agenti immobiliari si occupano di locazioni, vendite, consulenza e valutazioni nell’intera area urbana della Capitale.\r\nPer vendere, comprare o locare casa a Roma, rivolgiti a noi. Sapremo darti la valutazione del tuo immobile e una serie di altri servizi su misura per te.",
+  "website": "https://www.engelvoelkers.com/roma",
+  "image": "https://pic.im-cdn.it/imagenoresize/1335971180.jpg",
+  "is_paid": true,
+  "partnership": "Fimaa",
+  "real_estate_ads": 913,
+  "real_estate_sales": 2,
+  "region": "Lazio",
+  "province": "Roma",
+  "city": "Roma",
+  "macrozone": "Centro Storico",
+  "latitude": 41.8987,
+  "longitude": 12.4674,
+  "phones": [
+    "06 9763 7235",
+    "06 4554 8120"
+  ],
+  "opening_hours": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "agents": [
+    {
+      "id": 208670,
+      "name": "MC",
+      "surname": "Roma",
+      "gender": "male",
+      "thumbnail": "https://pic.im-cdn.it/agenti/208670/1619036199/180.jpg"
+    }
+  ],
+  "market": "it"
+}
