@@ -184,7 +184,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (541 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (544 KB)
 
 ### Search rentals by area ID
 
@@ -300,7 +300,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/agency.mjs) · [cURL](examples/curl/agency.sh) · [Output sample](output-samples/agency.json) (1 KB)
+[Node.js](examples/nodejs/agency.mjs) · [cURL](examples/curl/agency.sh) · [Output sample](output-samples/agency.json) (2 KB)
 
 ### Get an agency's listings
 
@@ -469,8 +469,8 @@ A real response from `GET /v1/immobiliare/search`, trimmed to the first items of
 
 ```json
 {
-  "count": 19605,
-  "total_ads": 19605,
+  "count": 19607,
+  "total_ads": 19607,
   "current_page": 1,
   "max_pages": 785,
   "listings": [

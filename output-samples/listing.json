@@ -1,7 +1,7 @@
 {
   "id": 134047753,
   "uuid": "c8c95f8e-c228-5c32-a125-66e6e53e6c90",
-  "url": null,
+  "url": "https://www.immobiliare.it/annunci/134047753/",
   "title": "Quadrilocale via delle Asole 2, Duomo, Milano",
   "contract": "sale",
   "is_new": false,
@@ -620,7 +620,7 @@
       ]
     }
   ],
-  "creation_date": null,
-  "last_modified_utc": null,
-  "last_modified_at": null
+  "creation_date": "2026-10-28T16:27:42Z",
+  "last_modified_utc": 1795774280.0,
+  "last_modified_at": "2026-11-27T10:11:20Z"
 }
